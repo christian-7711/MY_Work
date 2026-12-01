@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Assignment 2 Isingizwe Christian</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body style="background-image: url('memo.jpg'); background-size:auto;
+     background-repeat: var(2); background-position: center; background-attachment:scroll;">
+        
+
+        <div Class="container">
+        <h1>Assignment 2 of Interactive Web Development</h1>
+        <pre> MUSANZE CAMPUS
+              UR-CST
+              REG N0: 225034198
+              COMPUTER SCIENCE AND INFORMATION SECURITY 
+              YEAR 2 SEMESTER 1
+              DATE:30<sup>th</sup> SEPTEMBER 2026
+        </pre>
+        
+        </div><br><br><br>
+        <h4>Page 1</h4><hr>
+        <div class="container">
+        <strong>PART A:JAVASCRIPT FUNCTIONS</strong>
+
+        <!-- Question 1-->
+        <section>
+        <h2>Question 1 : Add Two Numbers</h2>
+        <p id="add">Addition of FirstNumber and SecondNumber</p>
+        <script>
+             function addNumbers() {
+               return FirstNumber + SecondNumber;
+        
+            }
+            let FirstNumber =25;
+            let SecondNumber =15;
+           document.getElementById("add").innerHTML =FirstNumber + " + " + SecondNumber + " = " 
+           + addNumbers(FirstNumber, SecondNumber);
+
+        </script>
+        
+        
+         </section>
+
+         <!-- Question 2-->
+
+         <section>
+            <h2>Question 2 :Calculate Area of a Rectangle</h2>
+            <p id="calc">Area of a Rectangle</p>
+            <script>
+                function calculateArea(Length,Width){
+                    return Area;
+                }
+                 let Length =12;
+                let Width = 8;
+                let Area = Length * Width;
+                document.getElementById("calc").innerHTML ="Length: " + Length + "<br>" +
+                "Width: " + Width + "<br>" +"Area: " + Area + " square units";
+                </script>
+            </section>
+
+            <!-- Question 3-->
+             <section>
+             <h2>Question 3 : Check Whether a Number is Even or Odd</h2>
+            <p id="check">Check Whether a Number is Even or Odd</p>
+            <script>
+                
+                function checkNumber(Number){
+                    if(Number % 2 ===0){
+                        return "Even Number";
+                    }
+                    else{
+                        return "Odd Number";
+                    }
+                }
+                let Number = 27;
+            document.getElementById("check").innerHTML ="Number: " + Number + "<br>" +"Result: " + Number + " is an " + checkNumber(Number);
+            </script>
+            </section>
+
+            <!-- Question 4-->
+             <section>
+             <h2>Question 4 : Calculate Student Grade</h2>
+            <p id="grade">Calculate Student Grade</p>
+            <table border="2" style="display:none">
+                <tr>
+                    <th>Mark</th>
+                    <th>Grade</th>
+                    </tr>
+                    <tr>
+                        <td>80-100</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>70-79</td>
+                        <td>B</td>
+                    </tr>
+                    <tr>
+                        <td>60-69</td>
+                        <td>C</td>
+                    </tr>
+                    <tr>
+                        <td>50-59</td>
+                        <td>D</td>
+                    </tr>
+                    <tr>
+                        <td>Below 50</td>
+                        <td>F</td>
+                    </tr>
+                </table>
+                <script>
+
+                    function calculateGrade(Mark){
+                        if(Mark >=80 && Mark <=100){
+                            return "A";
+                        }
+                        else if(Mark <=79 && Mark >=70){
+                            return "B";
+                        }
+                        else if(Mark <=69 && Mark >=60){
+                            return "C";
+                        }
+                        else if(Mark <=59 && Mark >=50){
+                            return "D";
+                        }
+                        else{
+                            return "F";
+                        }
+                    }
+                    let Mark = 76;
+                    document.getElementById("grade").innerHTML ="Mark: " + Mark + "<br>" +"Grade: " + calculateGrade(Mark);
+                </script>
+            </section>
+
+            <!-- Question 5-->
+             <section>
+       <h2>Question 5 : Calculate the Average of Three Numbers</h2>
+       <p id="aver">Average of Three Numbers</p>
+       <script>
+        function calculateAverage(Number1, Number2, Number3){
+            return Average;
+        }
+        let Number1 = 70;
+        let Number2 = 80;
+        let Number3 = 90;
+        let Average =(Number1 + Number2 + Number3) / 3;
+        document.getElementById("aver").innerHTML ="Numbers: " + Number1 + ", " + Number2 + ", " + Number3 + "<br>" +"Average: " + Average;
+       </script>
+    </section>
+      </div><br><br><br>
+      <h4>Page 2 </h4><hr>
+      <div class="container">
+        <strong>PART B: JAVASCRIPT OBJECTS</strong>
+        <!-- Question 6-->
+        <section>
+            <h2>Question 6: Create a Student Object</h2>
+            <p id="obj">Student Object</p>
+            <script>
+                let student ={name:"Jean Pierre",age: 21,program:"Information Technology",year: 3};
+                
+         document.getElementById("obj").innerHTML ="Name: " + student.name + "<br>" +"Age: " + student.age + "<br>" +"Program: " + student.program + "<br>" +"Year: " + student.year;
+</script>
+        </section>
+
+        <!-- Question 7-->
+        <section>
+            <h2>Question 7: Employee Objects and Salary Calculation</h2>
+            <p id="emp">Employee Objects and Salary Calculation</p>
+            <script>
+                let employee ={Name :"Alice",Department:"ICT",BasicSalary: 500000,
+                Allowance:100000};
+                calculateTotalSalary();
+                function calculateTotalSalary(){
+                    return employee.BasicSalary + employee.Allowance;
+                }
+                let TotalSalary = calculateTotalSalary();
+                document.getElementById("emp").innerHTML ="Name: " + employee.Name + 
+                "<br>" +"Department: " + employee.Department + "<br>" 
+                +"Basic Salary: " + employee.BasicSalary.toLocaleString()+" " + "RWF" + "<br>"
+                 +"Allowance: " + employee.Allowance.toLocaleString() + " " + "RWF" + 
+                "<br>" +"Total Salary: " + TotalSalary.toLocaleString() + " " + "RWF";
+                </script>
+                </section>
+
+            <!-- Question 8-->
+             <section>
+                <h2>Question 8:Product Object</h2>
+                <p id="prod">Product Object</p>
+                <script>
+                    let Product ={Name:"Laptop",category:"Computer",Price:750000,Quantity:3};
+                    calculateTotal();
+                    function calculateTotal(){
+                        return Product.Price * Product.Quantity;
+                    }
+                    document.getElementById("prod").innerHTML ="Name: " + Product.Name +
+                     "<br>" +"Category: " + Product.category + "<br>" +"Price: " +
+                      Product.Price.toLocaleString() + " " + "RWF" +
+                     "<br>" +"Quantity: " + Product.Quantity + "<br>" +"Total Value: " +
+                      calculateTotal().toLocaleString() + " " + "RWF";
+                </script>
+             </section>
+
+        <!-- Question 9-->
+         <section>
+            <h2>Question 9: Car Object</h2>
+            <p id="car">Car Object</p>
+            <script>
+                let Car ={brand:"Toyota",Model:"Corolla",Year:2022,Color:"White"};
+                displayInfo();
+                function displayInfo(){
+                    return "<br><br>" + 
+                    "Brand :"+ Car.brand + "<br>" + "Model :" + Car.Model + "<br> " + " Year :"+ 
+                    Car.Year + "<br>" +"Color:" + Car.Color;
+                }
+                document.getElementById("car").innerHTML ="Car Information : " + displayInfo();
+            </script>
+            </section>
+
+            <!-- Question 10-->
+            <section>
+                <h2>Question 10 :University Course Object</h2>
+                <p id="uni"> University Course </p>
+                <script>
+                    let course ={
+                        Coursecode:"WEB201",CourseName:"WEb Programming",
+                        Lecturer:"Mr Mbonabucya",Credits:10,Numberofstudents:45};
+                        displayCourse();
+                        function displayCourse(){
+                            return "Course Code :" + course.Coursecode +"<br>" + "Course Name : " + course.CourseName +
+                            "<br>" + "Lecturer:" + course.Lecturer + "<br>" +"Credits :" + course.Credits +"<br>" +
+                            "Number of Students :" + course.Numberofstudents;
+                        }
+                        document.getElementById("uni").innerHTML ="Course information <br><br>" + displayCourse();
+                </script>
+            </section>
+        </div><br><br><br><br>
+        <h4>Page 3</h4><hr>
+        
+        <h1>Assignment 3:Methods of String and how it works</h1>
+        <section class="container">
+        <p id="str">String Methods</p>
+        <script>
+            let info ="Hello, My Name is Christian. I am a Web Developer."
+      document.getElementById("str").innerHTML ="<strong>ORIGINAL String: </strong>" + info + "<br>" +
+      "<strong>String length method: </strong>" + info.length + "<br>" + 
+      "<strong>String CharAt() method: </strong>" + info.charAt(7) + "<br>" + 
+      "<strong>String CharcodeAt(): </strong>" + info.charCodeAt(7) + "<br>" +
+      "<strong>String at() method: </strong>" + info.at(12) + "<br>" +
+      "<strong>String [] method: </strong>" + info[12] + "<br>" +
+      "<strong>string Slice() method: </strong>" + info.slice(7, 12) + "<br>" +
+      "<strong>String Substring() method: </strong>" + info.substring(7, 12) + "<br>" +
+      "<strong>String Substr() method: </strong>" + info.substr(7, 5) + "<br>" +
+      "<strong>String Replace() method: </strong>" + info.replace("Christian", "Isingizwe") + "<br>" +
+      "<strong>String ReplaceAll() method: </strong>" + info.replaceAll("a", "AA") + "<br>" +
+      "<strong>String toUpperCase() method: </strong>" + info.toUpperCase() + "<br>" +
+      "<strong>String toLowerCase() method: </strong>" + info.toLowerCase() + "<br>" +
+      "<strong>String Concat() method: </strong>" + info.concat(" I like coding anyway.") + "<br>" +
+      "<strong>String Trim() method: </strong>" + info.trim() + "<br>" +
+      "<strong>String TrimStart() method: </strong>" + info.trimStart() + "<br>" +
+      "<strong>String TrimEnd() method: </strong>" + info.trimEnd() + "<br>" +
+      "<strong>String padstart() method: </strong>" + info.padStart(55, "#") + "<br>" +
+      "<strong>String padEnd() method: </strong>" + info.padEnd(55, "*") + "<br>" +
+      "<strong>String Repeat() method: </strong>" + info.repeat(2) + "<br>" +
+      "<strong>String Split() method: </strong>" + info.split(" ") + "<br>" ;
+
+       </script>
+        </section><br><br><br>
+        <h4>Page 4</h4>
+    </body>
+</html>
